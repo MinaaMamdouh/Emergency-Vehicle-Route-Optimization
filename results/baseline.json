@@ -1,0 +1,26 @@
+{
+  "normal": {
+    "unconstrained_time": 29.75511286384025,
+    "baseline_risk": 13.116000000000003,
+    "baseline_feasible": false,
+    "risk_limit": 9.58,
+    "priority": 1,
+    "closed_roads": 0
+  },
+  "rush_hour": {
+    "unconstrained_time": 47.29461770489405,
+    "baseline_risk": 16.252,
+    "baseline_feasible": false,
+    "risk_limit": 9.0,
+    "priority": 2,
+    "closed_roads": 0
+  },
+  "closures": {
+    "unconstrained_time": 58.74132433922713,
+    "baseline_risk": 16.008,
+    "baseline_feasible": false,
+    "risk_limit": 13.68,
+    "priority": 3,
+    "closed_roads": 34
+  }
+}
